@@ -1,0 +1,11 @@
+{
+  "id": "io.odysseus.hello",
+  "name": "Hello Odysseus",
+  "version": "1.0.0",
+  "description": "A demo plugin that changes the app title to 'Odysseus Plugins'.",
+  "author": "Zen0-99",
+  "tags": ["demo", "title"],
+  "entrypoints": {
+    "frontend": "plugin.js"
+  }
+}
