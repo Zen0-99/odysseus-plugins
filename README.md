@@ -16,7 +16,7 @@ A demo plugin repository for [Odysseus](https://github.com/Zen0-99/odysseus).
 1. Open Odysseus
 2. Click the **Plugins** button in the sidebar
 3. Paste this repo URL: `https://github.com/YOUR_USERNAME/odysseus-plugins`
-4. Click **Discover**
+4. Click **Search**
 5. Check **Hello Odysseus** and click **Install Selected**
 6. Reload the page when prompted
 
